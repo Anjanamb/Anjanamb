@@ -20,21 +20,21 @@ I build intelligent systems that bridge hardware and software. Currently focused
 
 ### 🔬 What I'm working on
 
-- 🏭 **RIF Institut, Dortmund** — Containerised brewery process control: PLC over MQTT, time-series replay via FastAPI + InfluxDB, Streamlit ops dashboards.
+- 🏭 **RIF Institut, Dortmund**: Containerised brewery process control. PLC over MQTT, time-series replay via FastAPI + InfluxDB, Streamlit ops dashboards.
 
 ### ✅ Recently wrapped
 
-- 🧠 **Lab Rotation 2 @ HHU (submitted August 2026)** - DPO for hallucination reduction on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm cuts DK-NLI unfaithfulness by 45% relative on top of a reproduced DataTuner SFT. 38-page report + slides.
-- 🔧 **sensor-anomaly-detection v2** - refined the v1 kitchen-sink (five detectors, four subsets, 184 features, Streamlit) into a learning-first walkthrough on FD004: Isolation Forest + DBSCAN over 20 hypothesis-driven features, seven executed notebooks, 99.5% cycle-level agreement between the two detectors.
-- 📈 **TFT + PPO pairs trader** - end-to-end, CI-tested forecasting + RL stat-arb pipeline whose look-ahead-free walk-forward honestly showed no edge over a SPY buy-and-hold (the value is the rigour, not a backtest Sharpe).
+- 🧠 **Lab Rotation 2 @ HHU (submitted August 2026)**: DPO for hallucination reduction on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm cuts DK-NLI unfaithfulness by 45% relative on top of a reproduced DataTuner SFT.
+- 🔧 **sensor-anomaly-detection**: Onset-of-degradation detection on NASA C-MAPSS FD004. Isolation Forest + DBSCAN over 20 hypothesis-driven features across seven executed notebooks; 99.5% cycle-level agreement between the two detectors.
+- 📈 **TFT + PPO pairs trader**: End-to-end, CI-tested forecasting + RL stat-arb pipeline whose look-ahead-free walk-forward honestly showed no edge over a SPY buy-and-hold (the value is the rigour, not a backtest Sharpe).
 
 ### ⭐ Featured work
 
 | | |
 |---|---|
-| 🖥️ **[wattson](https://github.com/Anjanamb/wattson)** | DL-workload-aware system monitor — `textual` TUI with GPU-aware process table, NVML temps, 1 Hz refresh. Active development. |
-| 🧠 **hallucination-preference-lr2** *(private repo, PDF report on request)* | Lab Rotation 2, HHU Düsseldorf. DPO on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness. E2E transfer arm reproduces DataTuner SFT then applies DPO on top: DK-NLI unfaithfulness 3.38% vs 6.12% (-45% rel). Submitted Aug 2026. |
-| 📈 **[tft-ppo-pairs-trader](https://github.com/Anjanamb/tft-ppo-pairs-trader)** | Temporal Fusion Transformer spread forecaster + PPO RL agent for multi-asset pairs trading (DuckDB · Gymnasium · Optuna/MLflow · Docker · CI, 41 tests). Built a look-ahead-free walk-forward backtester — hedge ratio *and* TFT refit per fold — that honestly showed the strategy has no edge over a SPY buy-and-hold: a pipeline rigorous enough to reject its own false positives. |
+| 🖥️ **[wattson](https://github.com/Anjanamb/wattson)** | DL-workload-aware system monitor. `textual` TUI with GPU-aware process table, NVML temps, 1 Hz refresh. Active development. |
+| 🧠 **hallucination-preference-lr2** *(private)* | Lab Rotation 2, HHU Düsseldorf. DPO on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness. E2E transfer arm reproduces DataTuner SFT then applies DPO on top: DK-NLI unfaithfulness 3.38% vs 6.12% (-45% rel). Submitted Aug 2026. |
+| 📈 **[tft-ppo-pairs-trader](https://github.com/Anjanamb/tft-ppo-pairs-trader)** | Temporal Fusion Transformer spread forecaster + PPO RL agent for multi-asset pairs trading (DuckDB · Gymnasium · Optuna/MLflow · Docker · CI, 41 tests). Built a look-ahead-free walk-forward backtester (hedge ratio *and* TFT refit per fold) that honestly showed the strategy has no edge over a SPY buy-and-hold: a pipeline rigorous enough to reject its own false positives. |
 | 🔧 **[sensor-anomaly-detection](https://github.com/Anjanamb/sensor-anomaly-detection)** | Onset-of-degradation detection on NASA C-MAPSS FD004, done as a learning-first walkthrough. Seven executed Jupyter notebooks; Isolation Forest (flags all 249 engines, median 210-cycle lead time) + DBSCAN (strict late confirmer, 99.5% agreement with IF on flagged cycles) over 20 hypothesis-driven features. |
 | 🔬 **[Digital-IC-NN-Duplication](https://github.com/Anjanamb/Digital-IC-Functionality-Duplication-Using-NN)** | NN-based digital twin for sequential circuits. Published at IEEE 2023. |
 | 🖼️ **[image-downsampling-processor](https://github.com/Anjanamb/custom-image-downsampling-processor)** | Verilog low-pass + downsample-by-2 processor, validated against Python reference via SSD. |
@@ -94,5 +94,5 @@ I build intelligent systems that bridge hardware and software. Currently focused
 </p>
 
 <p align="center">
-  <sub>💡 Curious devs: poke around <a href="https://anjanamb.github.io/">the portfolio</a> — toggle <code>▮ terminal</code> mode and try <code>help</code>. There are easter eggs.</sub>
+  <sub>💡 Curious devs: poke around <a href="https://anjanamb.github.io/">the portfolio</a>, toggle <code>▮ terminal</code> mode and try <code>help</code>. There are easter eggs.</sub>
 </p>
