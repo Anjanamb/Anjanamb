@@ -18,21 +18,22 @@
 
 I build intelligent systems that bridge hardware and software. Currently focused on **reducing hallucinations in task-oriented dialogue** via preference-based optimisation, **industrial IoT automation**, and applied ML for **time-series** problems.
 
-### 🔬 What I'm working on
+### 🎯 Availability
 
-- 🏭 **RIF Institut, Dortmund**: Containerised brewery process control. PLC over MQTT, time-series replay via FastAPI + InfluxDB, Streamlit ops dashboards.
+**Currently available for new roles**: Master's thesis, internships, or workstudent positions in ML/DL. Based in Germany, open to relocation.
 
 ### ✅ Recently wrapped
 
 - 🧠 **Lab Rotation 2 @ HHU (submitted August 2026)**: DPO for hallucination reduction on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm cuts DK-NLI unfaithfulness by 45% relative on top of a reproduced DataTuner SFT.
 - 🔧 **sensor-anomaly-detection**: Onset-of-degradation detection on NASA C-MAPSS FD004. Isolation Forest + DBSCAN over 20 hypothesis-driven features across seven executed notebooks; 99.5% cycle-level agreement between the two detectors.
 - 📈 **TFT + PPO pairs trader**: End-to-end, CI-tested forecasting + RL stat-arb pipeline whose look-ahead-free walk-forward honestly showed no edge over a SPY buy-and-hold (the value is the rigour, not a backtest Sharpe).
+- 🏭 **RIF Institut, Dortmund** (Jul 2025 - Jun 2026): Containerised brewery process control. PLC over MQTT, time-series replay via FastAPI + InfluxDB, Streamlit ops dashboards.
+- 🎓 **Student Teaching Assistant, HHU Düsseldorf** (Oct 2025 - Apr 2026): Evaluated and graded deep-learning course assignments; supported exam preparation, proctoring, and student guidance.
 
 ### ⭐ Featured work
 
 | | |
 |---|---|
-| 🖥️ **[wattson](https://github.com/Anjanamb/wattson)** | DL-workload-aware system monitor. `textual` TUI with GPU-aware process table, NVML temps, 1 Hz refresh. Active development. |
 | 🧠 **hallucination-preference-lr2** *(private)* | Lab Rotation 2, HHU Düsseldorf. DPO on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness. E2E transfer arm reproduces DataTuner SFT then applies DPO on top: DK-NLI unfaithfulness 3.38% vs 6.12% (-45% rel). Submitted Aug 2026. |
 | 📈 **[tft-ppo-pairs-trader](https://github.com/Anjanamb/tft-ppo-pairs-trader)** | Temporal Fusion Transformer spread forecaster + PPO RL agent for multi-asset pairs trading (DuckDB · Gymnasium · Optuna/MLflow · Docker · CI, 41 tests). Built a look-ahead-free walk-forward backtester (hedge ratio *and* TFT refit per fold) that honestly showed the strategy has no edge over a SPY buy-and-hold: a pipeline rigorous enough to reject its own false positives. |
 | 🔧 **[sensor-anomaly-detection](https://github.com/Anjanamb/sensor-anomaly-detection)** | Onset-of-degradation detection on NASA C-MAPSS FD004, done as a learning-first walkthrough. Seven executed Jupyter notebooks; Isolation Forest (flags all 249 engines, median 210-cycle lead time) + DBSCAN (strict late confirmer, 99.5% agreement with IF on flagged cycles) over 20 hypothesis-driven features. |
