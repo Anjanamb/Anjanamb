@@ -24,9 +24,10 @@ I build intelligent systems that bridge hardware and software. Currently focused
 
 ### ✅ Recently wrapped
 
+- 🤖 **hn-ml-trends**: LangGraph agent for Hacker News AI/ML trend tracking. Silver labels via qwen2.5:14b (Ollama) + Claude spot-check for the ceiling estimate; TF-IDF baseline 43.3% vs llama3.1:8b classifier 62.7% test accuracy; sentence-transformer clustering; conditional drill-down node fires on real category spikes (research +13.3 pp this window). All eight notebooks executed with baked-in outputs.
+- ⚡ **electricity-demand-kalman**: Classical state-space walkthrough on PJME hourly load. Hand-written Kalman filter + Ornstein-Uhlenbeck residual fit + LightGBM overlay, stacked over a per-month additive decomposition. Full-stack MAPE 0.59% vs persistence 3.27% on the held-out 2016-Q4 test window.
 - 🧠 **Lab Rotation 2 @ HHU (submitted August 2026)**: DPO for hallucination reduction on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness at matched hyperparameters. E2E transfer arm cuts DK-NLI unfaithfulness by 45% relative on top of a reproduced DataTuner SFT.
 - 🔧 **sensor-anomaly-detection**: Onset-of-degradation detection on NASA C-MAPSS FD004. Isolation Forest + DBSCAN over 20 hypothesis-driven features across seven executed notebooks; 99.5% cycle-level agreement between the two detectors.
-- 📈 **TFT + PPO pairs trader**: End-to-end, CI-tested forecasting + RL stat-arb pipeline whose look-ahead-free walk-forward honestly showed no edge over a SPY buy-and-hold (the value is the rigour, not a backtest Sharpe).
 - 🏭 **RIF Institut, Dortmund** (Jul 2025 - Jun 2026): Containerised brewery process control. PLC over MQTT, time-series replay via FastAPI + InfluxDB, Streamlit ops dashboards.
 - 🎓 **Student Teaching Assistant, HHU Düsseldorf** (Oct 2025 - Apr 2026): Evaluated and graded deep-learning course assignments; supported exam preparation, proctoring, and student guidance.
 
@@ -34,8 +35,9 @@ I build intelligent systems that bridge hardware and software. Currently focused
 
 | | |
 |---|---|
+| 🤖 **[hn-ml-trends](https://github.com/Anjanamb/hn-ml-trends)** | LangGraph agent that ingests Hacker News AI/ML stories, classifies them into 7 subtopics, embeds and clusters, and produces a trend report with a conditional drill-down node. Silver labels via qwen2.5:14b (Ollama) with Claude spot-check; TF-IDF baseline 43.3% vs local llama3.1:8b classifier 62.7% test accuracy. LangChain + LangGraph + sentence-transformers, entirely offline on Ollama. |
+| ⚡ **[electricity-demand-kalman](https://github.com/Anjanamb/electricity-demand-kalman)** | Classical state-space forecast on PJME hourly load: hand-written Kalman filter + Ornstein-Uhlenbeck residual + LightGBM overlay, stacked over a per-month additive decomposition. Full-stack MAPE 0.59% vs persistence 3.27% on the held-out 2016-Q4 test window (about 5x better). Seven executed Jupyter notebooks. |
 | 🧠 **hallucination-preference-lr2** *(private)* | Lab Rotation 2, HHU Düsseldorf. DPO on task-oriented dialogue NLG. LR1-labelled preferences beat gold/random baselines by 13-24x on faithfulness. E2E transfer arm reproduces DataTuner SFT then applies DPO on top: DK-NLI unfaithfulness 3.38% vs 6.12% (-45% rel). Submitted Aug 2026. |
-| 📈 **[tft-ppo-pairs-trader](https://github.com/Anjanamb/tft-ppo-pairs-trader)** | Temporal Fusion Transformer spread forecaster + PPO RL agent for multi-asset pairs trading (DuckDB · Gymnasium · Optuna/MLflow · Docker · CI, 41 tests). Built a look-ahead-free walk-forward backtester (hedge ratio *and* TFT refit per fold) that honestly showed the strategy has no edge over a SPY buy-and-hold: a pipeline rigorous enough to reject its own false positives. |
 | 🔧 **[sensor-anomaly-detection](https://github.com/Anjanamb/sensor-anomaly-detection)** | Onset-of-degradation detection on NASA C-MAPSS FD004, done as a learning-first walkthrough. Seven executed Jupyter notebooks; Isolation Forest (flags all 249 engines, median 210-cycle lead time) + DBSCAN (strict late confirmer, 99.5% agreement with IF on flagged cycles) over 20 hypothesis-driven features. |
 | 🔬 **[Digital-IC-NN-Duplication](https://github.com/Anjanamb/Digital-IC-Functionality-Duplication-Using-NN)** | NN-based digital twin for sequential circuits. Published at IEEE 2023. |
 | 🖼️ **[image-downsampling-processor](https://github.com/Anjanamb/custom-image-downsampling-processor)** | Verilog low-pass + downsample-by-2 processor, validated against Python reference via SSD. |
