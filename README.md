@@ -89,11 +89,11 @@ I build intelligent systems that bridge hardware and software. Currently focused
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Anjanamb&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
+  <img src="https://anjanamb-streak.vercel.app?user=Anjanamb&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anjanamb&theme=tokyo-night&bg_color=1a1b27&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph" />
+  <img src="https://anjanamb-activity.vercel.app/graph?username=Anjanamb&theme=tokyo-night&bg_color=1a1b27&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph" />
 </p>
 
 <p align="center">
